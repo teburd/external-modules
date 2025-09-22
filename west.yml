@@ -38,6 +38,12 @@ manifest:
       remote: zephyrproject-rtos
       groups:
         - external
+    - name: libpldm
+      revision: zephyr
+      url: git@github.com:teburd/libpldm.git
+      path: modules/lib/libpldm
+      groups:
+        - external
     - name: psa-arch-tests
       revision: 2cadb02a72eacda7042505dcbdd492371e8ce024
       path: modules/tee/tf-m/psa-arch-tests
